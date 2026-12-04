@@ -1,0 +1,6 @@
+{
+	"parent": "treadlightly:block/quad_cross_section_4",
+	"textures": {
+		"cross": "treadlightly:block/bamboo_shoots"
+	}
+}

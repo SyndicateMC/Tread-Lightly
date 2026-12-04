@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "treadlightly:block/cut_spore_sprouts"
+  }
+}

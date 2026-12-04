@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "treadlightly:block/cut_spore_sprouts"
+  }
+}

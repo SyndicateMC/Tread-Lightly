@@ -1,0 +1,15 @@
+{
+	"textures": {
+		"particle": "#litter"
+	},
+	"elements": [
+		{
+			"from": [8, 0, 8],
+			"to": [16, 1, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [8, 8, 16, 16], "texture": "#litter"}
+			}
+		}
+	]
+}

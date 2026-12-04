@@ -1,0 +1,6 @@
+{
+	"parent": "treadlightly:block/template_tinted_litter_4",
+	"textures": {
+		"litter": "treadlightly:block/pine_pile"
+	}
+}

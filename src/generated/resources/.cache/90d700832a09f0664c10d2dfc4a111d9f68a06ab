@@ -1,0 +1,10 @@
+// 1.21.1	2026-10-31T16:20:02.297817195	Tags for minecraft:worldgen/biome mod id treadlightly
+db75635a9bc36e736cf56101b9c81b3e37b69aac data/treadlightly/tags/worldgen/biome/has_feature/bamboo_shoots.json
+9d1c9cf5e3034e706083564fd5ab6f920c1dcf68 data/treadlightly/tags/worldgen/biome/has_feature/bush.json
+803131c7d95b192e2612f8961156156e39ed00ca data/treadlightly/tags/worldgen/biome/has_feature/leaf_litter.json
+382a7d0cbd429171deff792562ed88e746393eb2 data/treadlightly/tags/worldgen/biome/has_feature/patch_cut_grass.json
+1c5ea78745d042ad93e09fcc0a1ea7a544704a26 data/treadlightly/tags/worldgen/biome/has_feature/patch_dry_grass.json
+9c7fdb45358048f6da3baa6a87d1cff541725ee3 data/treadlightly/tags/worldgen/biome/has_feature/patch_short_grass.json
+e230510c9f5c1188c61cd1ad728a3d9a6bd3125f data/treadlightly/tags/worldgen/biome/has_feature/patch_spore_sprouts.json
+f9a896545c22d4bb842118725e279fd175075e52 data/treadlightly/tags/worldgen/biome/has_feature/pine_pile.json
+76e4e377f68e660b03724332f0826958565c805c data/treadlightly/tags/worldgen/biome/has_feature/wheatgrass.json

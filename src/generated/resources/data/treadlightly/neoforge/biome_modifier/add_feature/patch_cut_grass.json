@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/patch_cut_grass",
+  "features": "treadlightly:patch_cut_grass",
+  "step": "vegetal_decoration"
+}

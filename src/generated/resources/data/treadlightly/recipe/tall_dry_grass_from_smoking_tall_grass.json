@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 10,
+  "experience": 0.05,
+  "ingredient": {
+    "item": "minecraft:tall_grass"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:tall_dry_grass"
+  }
+}

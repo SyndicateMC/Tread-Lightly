@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 20,
+  "experience": 0.05,
+  "ingredient": {
+    "item": "minecraft:short_grass"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:short_dry_grass"
+  }
+}

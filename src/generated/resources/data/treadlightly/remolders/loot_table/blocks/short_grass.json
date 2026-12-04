@@ -1,0 +1,9 @@
+{
+  "molding": "json",
+  "remolder": {
+    "type": "replace",
+    "target": "pools[].entries[].children[1].name",
+    "value": "treadlightly:grass_seeds"
+  },
+  "selector": "minecraft:loot_table/blocks/short_grass"
+}

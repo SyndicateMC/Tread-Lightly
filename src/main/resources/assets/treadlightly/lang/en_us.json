@@ -1,0 +1,31 @@
+{
+  "block.treadlightly.shorter_grass": "Shorter Grass",
+  "block.treadlightly.cut_grass": "Cut Grass",
+  "block.treadlightly.short_dry_grass": "Short Dry Grass",
+  "block.treadlightly.tall_dry_grass": "Tall Dry Grass",
+  "block.treadlightly.bush": "Bush",
+  "block.treadlightly.wheatgrass": "Wheatgrass",
+
+  "block.treadlightly.leaf_litter": "Leaf Litter",
+  "block.treadlightly.dry_leaf_litter": "Dry Leaf Litter",
+  "block.treadlightly.pine_pile": "Pine Pile",
+
+  "block.treadlightly.bamboo_shoots": "Bamboo Shoots",
+
+  "block.treadlightly.cut_spore_sprouts": "Cut Spore Sprouts",
+  "block.treadlightly.short_spore_sprouts": "Short Spore Sprouts",
+  "block.treadlightly.tall_spore_sprouts": "Tall Spore Sprouts",
+
+  "block.treadlightly.marigold": "Marigold",
+  "block.treadlightly.rose": "Rose",
+  "block.treadlightly.echinacea": "Echinacea",
+
+  "block.treadlightly.morel": "Morel",
+  "block.treadlightly.chanterelle": "Chanterelle",
+
+  "item.treadlightly.grass_seeds": "Grass Seeds",
+  "item.treadlightly.mycelium_spores": "Mycelium Spores",
+  "item.treadlightly.humus": "Humus",
+
+  "tooltip.treadlightly.unobtainable": "Unobtainable/Unimplemented"
+}

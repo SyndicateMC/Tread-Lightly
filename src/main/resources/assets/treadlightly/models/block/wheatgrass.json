@@ -1,0 +1,7 @@
+{
+  "parent": "treadlightly:block/tinted_cross_overlay",
+  "textures": {
+    "cross": "treadlightly:block/wheatgrass_overlay",
+    "cross_tinted": "treadlightly:block/wheatgrass"
+  }
+}

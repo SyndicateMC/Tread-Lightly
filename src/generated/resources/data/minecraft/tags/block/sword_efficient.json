@@ -1,0 +1,19 @@
+{
+  "values": [
+    "treadlightly:shorter_grass",
+    "treadlightly:cut_grass",
+    "treadlightly:short_dry_grass",
+    "treadlightly:tall_dry_grass",
+    "treadlightly:bush",
+    "treadlightly:wheatgrass",
+    "treadlightly:leaf_litter",
+    "treadlightly:dry_leaf_litter",
+    "treadlightly:pine_pile",
+    "treadlightly:bamboo_shoots",
+    "treadlightly:cut_spore_sprouts",
+    "treadlightly:short_spore_sprouts",
+    "treadlightly:tall_spore_sprouts",
+    "treadlightly:marigold",
+    "treadlightly:rose"
+  ]
+}

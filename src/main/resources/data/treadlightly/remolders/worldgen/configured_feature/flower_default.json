@@ -1,0 +1,14 @@
+{
+  "molding": "json",
+  "remolder": {
+    "type": "add",
+    "target": "config.feature.feature.config.to_place.entries[]",
+    "value": {
+      "data": {
+        "Name": "treadlightly:marigold"
+      },
+      "weight": 1
+    }
+  },
+  "selector": "worldgen/configured_feature/flower_default"
+}

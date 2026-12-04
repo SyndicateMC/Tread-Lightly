@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 20,
+  "experience": 0.05,
+  "ingredient": {
+    "item": "treadlightly:leaf_litter"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:dry_leaf_litter"
+  }
+}

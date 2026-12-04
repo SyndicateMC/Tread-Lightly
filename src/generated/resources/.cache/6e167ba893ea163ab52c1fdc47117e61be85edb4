@@ -1,0 +1,4 @@
+// 1.21.1	2026-11-11T14:16:40.044428483	Tags for minecraft:item mod id treadlightly
+d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/item/bee_food.json
+d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/item/small_flowers.json
+d1da916174e73dbb0a5239f3d502629b68db08f2 data/treadlightly/tags/item/is_unobtainable.json

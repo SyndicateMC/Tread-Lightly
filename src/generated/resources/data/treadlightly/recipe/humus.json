@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": [
+      {
+        "item": "treadlightly:leaf_litter"
+      },
+      {
+        "item": "treadlightly:dry_leaf_litter"
+      }
+    ]
+  },
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "treadlightly:humus"
+  }
+}

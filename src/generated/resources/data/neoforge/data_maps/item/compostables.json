@@ -1,0 +1,52 @@
+{
+  "values": {
+    "treadlightly:bamboo_shoots": {
+      "chance": 0.25
+    },
+    "treadlightly:bush": {
+      "chance": 0.3
+    },
+    "treadlightly:cut_grass": {
+      "chance": 0.2
+    },
+    "treadlightly:cut_spore_sprouts": {
+      "chance": 0.2
+    },
+    "treadlightly:dry_leaf_litter": {
+      "chance": 0.1
+    },
+    "treadlightly:grass_seeds": {
+      "chance": 0.3
+    },
+    "treadlightly:humus": {
+      "chance": 0.5
+    },
+    "treadlightly:leaf_litter": {
+      "chance": 0.1
+    },
+    "treadlightly:mycelium_spores": {
+      "chance": 0.3
+    },
+    "treadlightly:pine_pile": {
+      "chance": 0.1
+    },
+    "treadlightly:short_dry_grass": {
+      "chance": 0.3
+    },
+    "treadlightly:short_spore_sprouts": {
+      "chance": 0.3
+    },
+    "treadlightly:shorter_grass": {
+      "chance": 0.2
+    },
+    "treadlightly:tall_dry_grass": {
+      "chance": 0.3
+    },
+    "treadlightly:tall_spore_sprouts": {
+      "chance": 0.5
+    },
+    "treadlightly:wheatgrass": {
+      "chance": 0.3
+    }
+  }
+}
