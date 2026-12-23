@@ -34,6 +34,10 @@ public class TLDataMapProvider extends DataMapProvider {
 
                 .add(TLItems.GRASS_SEEDS, new Compostable(0.3F), false)
                 .add(TLItems.MYCELIUM_SPORES, new Compostable(0.3F), false)
-                .add(TLItems.HUMUS, new Compostable(0.5F), false);
+                .add(TLItems.HUMUS, new Compostable(0.5F), false)
+
+                .add(TLBlocks.MARIGOLD.getId(), new Compostable(0.65F), false)
+                .add(TLBlocks.ROSE.getId(), new Compostable(0.65F), false)
+                .add(TLBlocks.ECHINACEA.getId(), new Compostable(0.65F), false);
     }
 }

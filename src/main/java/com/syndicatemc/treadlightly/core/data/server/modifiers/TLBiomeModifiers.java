@@ -21,19 +21,31 @@ import java.util.stream.Stream;
 
 public class TLBiomeModifiers {
     public static void bootstrap(BootstrapContext<BiomeModifier> context) {
-        addFeature(context, "patch_shorter_grass", TLBiomeTags.HAS_SHORTER_GRASS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_SHORTER_GRASS);
-        addFeature(context, "patch_cut_grass", TLBiomeTags.HAS_CUT_GRASS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_CUT_GRASS);
-        addFeature(context, "patch_dry_grass", TLBiomeTags.HAS_DRY_GRASS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_DRY_GRASS);
+        addFeature(context, "patch_grass_variants/sparse", TLBiomeTags.HAS_GRASS_VARIANTS_SPARSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_GRASS_VARIANTS_SPARSE);
+        addFeature(context, "patch_grass_variants/moderate", TLBiomeTags.HAS_GRASS_VARIANTS_MODERATE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_GRASS_VARIANTS_MODERATE);
+        addFeature(context, "patch_grass_variants/dense", TLBiomeTags.HAS_GRASS_VARIANTS_DENSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_GRASS_VARIANTS_DENSE);
+        addFeature(context, "patch_dry_grass/sparse", TLBiomeTags.HAS_DRY_GRASS_SPARSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_DRY_GRASS_SPARSE);
+        addFeature(context, "patch_dry_grass/moderate", TLBiomeTags.HAS_DRY_GRASS_MODERATE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_DRY_GRASS_MODERATE);
+        addFeature(context, "patch_wheatgrass/sparse", TLBiomeTags.HAS_WHEATGRASS_SPARSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_WHEATGRASS_SPARSE);
+        addFeature(context, "patch_wheatgrass/dense", TLBiomeTags.HAS_WHEATGRASS_DENSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_WHEATGRASS_DENSE);
 
-        addFeature(context, "bush", TLBiomeTags.HAS_BUSH, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.BUSH);
-        addFeature(context, "wheatgrass", TLBiomeTags.HAS_WHEATGRASS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.WHEATGRASS);
+        addFeature(context, "patch_bush/sparse", TLBiomeTags.HAS_BUSH_SPARSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_BUSH_SPARSE);
+        addFeature(context, "patch_bush/moderate", TLBiomeTags.HAS_BUSH_MODERATE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_BUSH_MODERATE);
+        addFeature(context, "patch_bush/dense", TLBiomeTags.HAS_BUSH_DENSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_BUSH_DENSE);
 
-        addFeature(context, "leaf_litter", TLBiomeTags.HAS_LEAF_LITTER, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.LEAF_LITTER, TLPlacedFeatures.DRY_LEAF_LITTER);
-        addFeature(context, "pine_pile", TLBiomeTags.HAS_PINE_PILE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PINE_PILE);
+        addFeature(context, "leaf_litter/deciduous", TLBiomeTags.HAS_LEAF_LITTER_DECIDUOUS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.LEAF_LITTER_DECIDUOUS);
+        addFeature(context, "leaf_litter/mixed", TLBiomeTags.HAS_LEAF_LITTER_MIXED, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.LEAF_LITTER_MIXED);
+        addFeature(context, "leaf_litter/coniferous", TLBiomeTags.HAS_LEAF_LITTER_CONIFEROUS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.LEAF_LITTER_CONIFEROUS);
 
         addFeature(context, "bamboo_shoots", TLBiomeTags.HAS_BAMBOO_SHOOTS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.BAMBOO_SHOOTS);
-
         addFeature(context, "patch_spore_sprouts", TLBiomeTags.HAS_SPORE_SPROUTS, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.PATCH_SPORE_SPROUTS);
+
+        addFeature(context, "outcrops/sparse", TLBiomeTags.HAS_OUTCROPS_SPARSE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.OUTCROPS_SPARSE);
+        addFeature(context, "outcrops/moderate", TLBiomeTags.HAS_OUTCROPS_MODERATE, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.OUTCROPS_MODERATE);
+
+        addFeature(context, "flower_rose", TLBiomeTags.HAS_ROSES, GenerationStep.Decoration.VEGETAL_DECORATION, TLPlacedFeatures.FLOWER_ROSE);
+
+        addFeature(context, "ore_malachite", TLBiomeTags.HAS_MALACHITE, GenerationStep.Decoration.UNDERGROUND_ORES, TLPlacedFeatures.ORE_MALACHITE);
     }
 
     @SafeVarargs

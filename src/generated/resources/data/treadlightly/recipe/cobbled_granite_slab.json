@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "treadlightly:cobbled_granite"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "treadlightly:cobbled_granite_slab"
+  }
+}

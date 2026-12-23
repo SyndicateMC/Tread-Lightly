@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/ore_malachite",
+  "features": "treadlightly:ore_malachite",
+  "step": "underground_ores"
+}

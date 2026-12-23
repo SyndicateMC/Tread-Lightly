@@ -1,11 +1,21 @@
-// 1.21.1	2026-11-11T10:52:50.764471865	Tags for minecraft:block mod id treadlightly
+// 1.21.1	2026-12-19T18:53:16.682979128	Tags for minecraft:block mod id treadlightly
+90ffe3100e5fc22ae38fb1ec0a1122d521440618 data/c/tags/block/cobblestones.json
+e647dc73da7a5e89fab5e9aaa674d507e26892d9 data/c/tags/block/stones.json
+e647dc73da7a5e89fab5e9aaa674d507e26892d9 data/minecraft/tags/block/base_stone_overworld.json
+e647dc73da7a5e89fab5e9aaa674d507e26892d9 data/minecraft/tags/block/deepslate_ore_replaceables.json
 0eed7ae5010bb5db86f2d26fc679a07ac830d173 data/minecraft/tags/block/enchantment_power_transmitter.json
 d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/block/enderman_holdable.json
+ab4f75b81fabc9987baddb042cb7a97220ec661a data/minecraft/tags/block/flower_pots.json
 0eed7ae5010bb5db86f2d26fc679a07ac830d173 data/minecraft/tags/block/mineable/axe.json
+f512ce5efec5f51c26224a9e6e744eaa590536d1 data/minecraft/tags/block/mineable/pickaxe.json
 0eed7ae5010bb5db86f2d26fc679a07ac830d173 data/minecraft/tags/block/replaceable.json
-0eed7ae5010bb5db86f2d26fc679a07ac830d173 data/minecraft/tags/block/replaceable_by_trees.json
+41f29e60acc22cc4c0c646c75748de25d933e224 data/minecraft/tags/block/replaceable_by_trees.json
+73729a5984e65a90e248d33b43269eca6404fba5 data/minecraft/tags/block/slabs.json
 d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/block/small_flowers.json
-8eb9d80b659ff148be5ec9b28e8376b46f5b7d3e data/minecraft/tags/block/sword_efficient.json
+7a514f733f8583afe30a0552992c1bc08a81f77b data/minecraft/tags/block/stairs.json
+16a034a3de9100509d1383ad55a87697fe91d728 data/minecraft/tags/block/sword_efficient.json
+623a2b7cbc99f51d9222ac5d7c514718e49ce291 data/minecraft/tags/block/tall_flowers.json
+3d7c6b6520818212dbb020a5979d2833461e7a68 data/minecraft/tags/block/walls.json
 1562180fb1ecc556f7191095ff13221520ff79ef data/treadlightly/tags/block/grass_can_be_cut.json
 d443e77e621f8f204528a9f62ebcbf788f133220 data/treadlightly/tags/block/grass_seeds_plantable.json
 4b662b5a13539c4f9dd01083c9dd173ad06c9473 data/treadlightly/tags/block/humus_placeable.json

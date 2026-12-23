@@ -27,7 +27,7 @@ import java.util.function.BiFunction;
 
 public class LitterBlock extends BushBlock {
     public static final MapCodec<LitterBlock> CODEC = simpleCodec(LitterBlock::new);
-    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;;
+    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final IntegerProperty AMOUNT = IntegerProperty.create("amount", 1, 4);
     private static final BiFunction<Direction, Integer, VoxelShape> SHAPE_BY_PROPERTIES = Util.memoize((direction, integer) -> {
         VoxelShape[] shapes = new VoxelShape[]{

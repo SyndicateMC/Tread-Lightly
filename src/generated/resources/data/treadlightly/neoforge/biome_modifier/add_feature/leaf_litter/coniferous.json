@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/leaf_litter/coniferous",
+  "features": "treadlightly:leaf_litter/coniferous",
+  "step": "vegetal_decoration"
+}

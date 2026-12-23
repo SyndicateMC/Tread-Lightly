@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "treadlightly:cobbled_tuff"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tuff_pebbles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "treadlightly:tuff_pebbles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tuff_pebbles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "treadlightly:cobbled_tuff"
+    ]
+  }
+}

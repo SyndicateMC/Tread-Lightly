@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "treadlightly:block/cobbled_granite",
+    "side": "treadlightly:block/cobbled_granite",
+    "top": "treadlightly:block/cobbled_granite"
+  }
+}

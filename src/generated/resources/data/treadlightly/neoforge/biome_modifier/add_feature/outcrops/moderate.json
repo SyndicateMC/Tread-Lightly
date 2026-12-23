@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/outcrops/moderate",
+  "features": "treadlightly:outcrops/moderate",
+  "step": "vegetal_decoration"
+}

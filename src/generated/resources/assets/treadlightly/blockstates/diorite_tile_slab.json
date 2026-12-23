@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "treadlightly:block/diorite_tile_slab"
+    },
+    "type=double": {
+      "model": "treadlightly:block/diorite_tiles"
+    },
+    "type=top": {
+      "model": "treadlightly:block/diorite_tile_slab_top"
+    }
+  }
+}

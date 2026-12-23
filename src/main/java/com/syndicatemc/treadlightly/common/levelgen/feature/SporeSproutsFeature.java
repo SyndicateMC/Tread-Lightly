@@ -48,8 +48,8 @@ public class SporeSproutsFeature extends Feature<NoneFeatureConfiguration> {
     public void placeSprouts(LevelAccessor world, BlockPos pos, RandomSource rand) {
         float check = rand.nextFloat();
         if (check < 0.05F) {
-            if (world.isEmptyBlock(pos) && world.isEmptyBlock(pos.above())) {
-                DoublePlantBlock.placeAt(world, TLBlocks.TALL_SPORE_SPROUTS.get().defaultBlockState(), pos, 2);
+            if (world.isEmptyBlock(pos)) {
+                world.setBlock(pos, TLBlocks.TALL_SPORE_SPROUTS.get().defaultBlockState(), 2);
             }
         } else if (check < 0.40F) {
             if (world.isEmptyBlock(pos)) {

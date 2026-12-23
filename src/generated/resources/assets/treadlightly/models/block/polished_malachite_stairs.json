@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "treadlightly:block/polished_malachite",
+    "side": "treadlightly:block/polished_malachite",
+    "top": "treadlightly:block/polished_malachite"
+  }
+}

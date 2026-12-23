@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "treadlightly:block/tuff_tiles",
+    "side": "treadlightly:block/tuff_tiles",
+    "top": "treadlightly:block/tuff_tiles"
+  }
+}

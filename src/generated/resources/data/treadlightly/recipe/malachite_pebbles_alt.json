@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "treadlightly:config",
+        "value": "cobbled_stones"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "treadlightly:malachite"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "treadlightly:malachite_pebbles"
+  }
+}

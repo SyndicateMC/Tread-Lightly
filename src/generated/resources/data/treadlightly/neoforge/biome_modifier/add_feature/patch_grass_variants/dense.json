@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/patch_grass_variants/dense",
+  "features": "treadlightly:patch_grass_variants/dense",
+  "step": "vegetal_decoration"
+}

@@ -2,7 +2,9 @@
   "required": true,
   "package": "com.syndicatemc.treadlightly.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "OreVeinifierMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

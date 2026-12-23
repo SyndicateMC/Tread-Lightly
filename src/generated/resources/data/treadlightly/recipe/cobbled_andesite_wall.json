@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "treadlightly:cobbled_andesite"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "treadlightly:cobbled_andesite_wall"
+  }
+}

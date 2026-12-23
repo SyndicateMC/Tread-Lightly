@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "treadlightly:block/polished_malachite_slab"
+    },
+    "type=double": {
+      "model": "treadlightly:block/polished_malachite"
+    },
+    "type=top": {
+      "model": "treadlightly:block/polished_malachite_slab_top"
+    }
+  }
+}

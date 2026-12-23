@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "treadlightly:cobbled_malachite"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:malachite"
+  }
+}

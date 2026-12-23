@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "treadlightly:andesite_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:andesite_brick_stairs"
+  }
+}

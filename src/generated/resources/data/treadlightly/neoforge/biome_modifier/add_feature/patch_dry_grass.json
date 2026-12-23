@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#treadlightly:has_feature/patch_dry_grass",
-  "features": "treadlightly:patch_dry_grass",
-  "step": "vegetal_decoration"
-}

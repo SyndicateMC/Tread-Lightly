@@ -11,16 +11,29 @@ import com.syndicatemc.treadlightly.core.data.server.tags.TLBiomeTagsProvider;
 import com.syndicatemc.treadlightly.core.data.server.tags.TLBlockTagsProvider;
 import com.syndicatemc.treadlightly.core.data.server.tags.TLItemTagsProvider;
 import com.syndicatemc.treadlightly.core.other.TLClientCompat;
+import com.syndicatemc.treadlightly.core.other.TLCompat;
+import com.syndicatemc.treadlightly.core.other.TLConstants;
 import com.syndicatemc.treadlightly.core.registry.*;
 import com.teamabnormals.blueprint.core.util.registry.BlockSubRegistryHelper;
 import com.teamabnormals.blueprint.core.util.registry.RegistryHelper;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.PackLocationInfo;
+import net.minecraft.server.packs.PackSelectionConfig;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.PathPackResources;
+import net.minecraft.server.packs.repository.BuiltInPackSource;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackSource;
+import net.neoforged.fml.ModList;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -30,6 +43,9 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 
+import java.io.IOException;
+import java.nio.file.Path;
+import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 
 @Mod(TreadLightly.MOD_ID)
@@ -43,16 +59,20 @@ public class TreadLightly {
         TLItems.ITEMS.register(bus);
         TLSoundEvents.SOUND_EVENTS.register(bus);
         TLFeatures.FEATURES.register(bus);
+        TLConditionSerializers.CONDITION_SERIALIZERS.register(bus);
 
         bus.addListener(this::commonSetup);
         bus.addListener(this::clientSetup);
         bus.addListener(this::dataSetup);
 
-        //container.registerConfig(ModConfig.Type.COMMON, AloofConfig.COMMON_SPEC);
+
+        bus.addListener(this::addPackFinders);
+
+        container.registerConfig(ModConfig.Type.COMMON, TLConfig.COMMON_SPEC);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        //event.enqueueWork(TLCompat::registerCompat);
+        event.enqueueWork(TLCompat::registerCompat);
     }
 
     private void clientSetup(FMLClientSetupEvent event) {
@@ -83,5 +103,28 @@ public class TreadLightly {
 
     public static ResourceLocation location(String path) {
         return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
+    }
+
+    public void addPackFinders(AddPackFindersEvent event) {
+        try {
+            if (event.getPackType() == PackType.CLIENT_RESOURCES && ModList.get().isLoaded(TLConstants.CAVERNS_AND_CHASMS)) {
+                addBuiltinResourcePack(event, "tl_cc_compat", Component.literal("tl_cc_compat"));
+            }
+        } catch (IOException ex) {
+            LOGGER.error("Failed to load Caverns & Chasms resource compat for Tread Lightly");
+        }
+    }
+
+    private static void addBuiltinResourcePack(AddPackFindersEvent event, String filename, Component displayName) throws IOException {
+        String name = "assets/" + MOD_ID + "/resourcepacks/" + filename;
+        String id = "builtin/" + name;
+        Path resourcePath = ModList.get().getModFileById(MOD_ID).getFile().findResource(name);
+        Pack pack = Pack.readMetaAndCreate(
+                new PackLocationInfo(id, displayName, PackSource.BUILT_IN, Optional.empty()),
+                BuiltInPackSource.fromName((path) -> new PathPackResources(path, resourcePath)),
+                PackType.CLIENT_RESOURCES,
+                new PackSelectionConfig(true, Pack.Position.TOP, false)
+        );
+        event.addRepositorySource((packConsumer) -> packConsumer.accept(pack));
     }
 }

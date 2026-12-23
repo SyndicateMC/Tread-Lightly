@@ -9,6 +9,7 @@ import net.minecraft.data.tags.TagsProvider;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 import java.util.concurrent.CompletableFuture;
@@ -28,12 +29,30 @@ public class TLItemTagsProvider extends BlueprintItemTagsProvider {
             addFlowerTags(item);
         }
 
-        this.tag(TLItemTags.IS_UNOBTAINABLE).add(MOREL.asItem(), CHANTERELLE.asItem(), ROSE.asItem(), ECHINACEA.asItem());
+        for (Item item : new Item[]{
+                ECHINACEA.asItem()
+        }) {
+            addTallFlowerTags(item);
+        }
+
+        this.tag(TLItemTags.IS_UNOBTAINABLE).add(MOREL.asItem(), CHANTERELLE.asItem(), ANDESITE_SPELEOTHEM.asItem());
+
+        this.tag(ItemTags.STONE_CRAFTING_MATERIALS).add(COBBLED_ANDESITE.asItem(), COBBLED_DIORITE.asItem(), COBBLED_GRANITE.asItem(), COBBLED_MALACHITE.asItem(), COBBLED_TUFF.asItem());
+        this.tag(ItemTags.STONE_TOOL_MATERIALS).add(COBBLED_ANDESITE.asItem(), COBBLED_DIORITE.asItem(), COBBLED_GRANITE.asItem(), COBBLED_MALACHITE.asItem(), COBBLED_TUFF.asItem());
+        this.tag(Tags.Items.STONES).add(MALACHITE.asItem());
+
+        this.tag(Tags.Items.COBBLESTONES).add(
+                COBBLED_ANDESITE.asItem(), COBBLED_GRANITE.asItem(), COBBLED_DIORITE.asItem(), COBBLED_MALACHITE.asItem(), COBBLED_TUFF.asItem()
+        );
     }
 
     private void addFlowerTags(Item item) {
-
         this.tag(ItemTags.SMALL_FLOWERS).add(item);
+        this.tag(ItemTags.BEE_FOOD).add(item);
+    }
+
+    private void addTallFlowerTags(Item item) {
+        this.tag(ItemTags.TALL_FLOWERS).add(item);
         this.tag(ItemTags.BEE_FOOD).add(item);
     }
 }

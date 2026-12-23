@@ -1,4 +1,7 @@
 {
-  "type": "treadlightly:pine_pile",
-  "config": {}
+  "type": "treadlightly:litter",
+  "config": {
+    "block": "treadlightly:pine_pile",
+    "spread": 2
+  }
 }

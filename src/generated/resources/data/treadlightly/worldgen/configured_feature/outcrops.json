@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "treadlightly:outcrop",
+          "config": {
+            "block": "minecraft:andesite",
+            "depth": 12,
+            "pebble": "treadlightly:andesite_pebbles",
+            "slab": "minecraft:andesite_slab"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "treadlightly:outcrop",
+          "config": {
+            "block": "minecraft:diorite",
+            "depth": 12,
+            "pebble": "treadlightly:diorite_pebbles",
+            "slab": "minecraft:diorite_slab"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "treadlightly:outcrop",
+          "config": {
+            "block": "minecraft:granite",
+            "depth": 12,
+            "pebble": "treadlightly:granite_pebbles",
+            "slab": "minecraft:granite_slab"
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}

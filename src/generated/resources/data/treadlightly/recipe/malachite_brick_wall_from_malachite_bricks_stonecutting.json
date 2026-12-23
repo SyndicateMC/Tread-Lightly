@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "treadlightly:malachite_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:malachite_brick_wall"
+  }
+}

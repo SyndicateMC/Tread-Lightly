@@ -1,0 +1,32 @@
+{
+  "block.treadlightly.andesite_bricks": "Cobbled Andesite Bricks",
+  "block.treadlightly.andesite_brick_stairs": "Cobbled Andesite Brick Stairs",
+  "block.treadlightly.andesite_brick_slab": "Cobbled Andesite Brick Slab",
+  "block.treadlightly.andesite_brick_wall": "Cobbled Andesite Brick Wall",
+  "block.treadlightly.diorite_bricks": "Cobbled Diorite Bricks",
+  "block.treadlightly.diorite_brick_stairs": "Cobbled Diorite Brick Stairs",
+  "block.treadlightly.diorite_brick_slab": "Cobbled Diorite Brick Slab",
+  "block.treadlightly.diorite_brick_wall": "Cobbled Diorite Brick Wall",
+  "block.treadlightly.granite_bricks": "Cobbled Granite Bricks",
+  "block.treadlightly.granite_brick_stairs": "Cobbled Granite Brick Stairs",
+  "block.treadlightly.granite_brick_slab": "Cobbled Granite Brick Slab",
+  "block.treadlightly.granite_brick_wall": "Cobbled Granite Brick Wall",
+
+  "block.treadlightly.andesite_tiles": "Cobbled Andesite Tiles",
+  "block.treadlightly.andesite_tile_stairs": "Cobbled Andesite Tile Stairs",
+  "block.treadlightly.andesite_tile_slab": "Cobbled Andesite Tile Slab",
+  "block.treadlightly.andesite_tile_wall": "Cobbled Andesite Tile Wall",
+  "block.treadlightly.diorite_tiles": "Cobbled Diorite Tiles",
+  "block.treadlightly.diorite_tile_stairs": "Cobbled Diorite Tile Stairs",
+  "block.treadlightly.diorite_tile_slab": "Cobbled Diorite Tile Slab",
+  "block.treadlightly.diorite_tile_wall": "Cobbled Diorite Tile Wall",
+  "block.treadlightly.granite_tiles": "Cobbled Granite Tiles",
+  "block.treadlightly.granite_tile_stairs": "Cobbled Granite Tile Stairs",
+  "block.treadlightly.granite_tile_slab": "Cobbled Granite Tile Slab",
+  "block.treadlightly.granite_tile_wall": "Cobbled Granite Tile Wall",
+
+  "block.treadlightly.tuff_tiles": "Schist Tiles",
+  "block.treadlightly.tuff_tile_stairs": "Schist Tile Stairs",
+  "block.treadlightly.tuff_tile_slab": "Schist Tile Slab",
+  "block.treadlightly.tuff_tile_wall": "Schist Tile Wall"
+}

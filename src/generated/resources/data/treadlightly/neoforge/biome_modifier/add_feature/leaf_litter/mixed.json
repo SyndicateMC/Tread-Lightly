@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/leaf_litter/mixed",
+  "features": "treadlightly:leaf_litter/mixed",
+  "step": "vegetal_decoration"
+}

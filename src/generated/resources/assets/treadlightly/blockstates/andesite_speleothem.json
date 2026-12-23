@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "amount=1,hanging=false": {
+      "model": "treadlightly:block/andesite_speleothem_1"
+    },
+    "amount=1,hanging=true": {
+      "model": "treadlightly:block/andesite_speleothem_1",
+      "x": 180
+    },
+    "amount=2,hanging=false": {
+      "model": "treadlightly:block/andesite_speleothem_2"
+    },
+    "amount=2,hanging=true": {
+      "model": "treadlightly:block/andesite_speleothem_2",
+      "x": 180
+    },
+    "amount=3,hanging=false": {
+      "model": "treadlightly:block/andesite_speleothem_3"
+    },
+    "amount=3,hanging=true": {
+      "model": "treadlightly:block/andesite_speleothem_3",
+      "x": 180
+    }
+  }
+}

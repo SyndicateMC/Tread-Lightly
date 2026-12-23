@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/leaf_litter/deciduous",
+  "features": "treadlightly:leaf_litter/deciduous",
+  "step": "vegetal_decoration"
+}

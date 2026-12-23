@@ -91,17 +91,59 @@ public class TLLootTableProvider extends LootTableProvider {
 
             this.add(CUT_SPORE_SPROUTS.get(), this::createSporeSproutDrops);
             this.add(SHORT_SPORE_SPROUTS.get(), this::createSporeSproutDrops);
-            this.add(TALL_SPORE_SPROUTS.get(), this.createTallSporeSproutDrops(TALL_SPORE_SPROUTS.get(), SHORT_SPORE_SPROUTS.get()));
+            this.add(TALL_SPORE_SPROUTS.get(), this::createSporeSproutDrops);
 
             this.add(ECHINACEA.get(), block -> this.createSinglePropConditionTable(block, DoublePlantBlock.HALF, DoubleBlockHalf.LOWER));
 
             //drop self
             for (DeferredBlock<Block> object : new DeferredBlock[]{
                     MARIGOLD, ROSE,
-                    MOREL, CHANTERELLE
+                    MOREL, CHANTERELLE,
+
+                    COBBLED_ANDESITE, COBBLED_ANDESITE_STAIRS, COBBLED_ANDESITE_WALL,
+                    COBBLED_DIORITE, COBBLED_DIORITE_STAIRS, COBBLED_DIORITE_WALL,
+                    COBBLED_GRANITE, COBBLED_GRANITE_STAIRS, COBBLED_GRANITE_WALL,
+                    COBBLED_MALACHITE, COBBLED_MALACHITE_STAIRS, COBBLED_MALACHITE_WALL,
+                    COBBLED_TUFF, COBBLED_TUFF_STAIRS, COBBLED_TUFF_WALL,
+
+                    ANDESITE_BRICKS, ANDESITE_BRICK_STAIRS, ANDESITE_BRICK_WALL,
+                    DIORITE_BRICKS, DIORITE_BRICK_STAIRS, DIORITE_BRICK_WALL,
+                    GRANITE_BRICKS, GRANITE_BRICK_STAIRS, GRANITE_BRICK_WALL,
+                    MALACHITE_BRICKS, MALACHITE_BRICK_STAIRS, MALACHITE_BRICK_WALL,
+
+                    ANDESITE_TILES, ANDESITE_TILE_STAIRS, ANDESITE_TILE_WALL,
+                    DIORITE_TILES, DIORITE_TILE_STAIRS, DIORITE_TILE_WALL,
+                    GRANITE_TILES, GRANITE_TILE_STAIRS, GRANITE_TILE_WALL,
+                    MALACHITE_TILES, MALACHITE_TILE_STAIRS, MALACHITE_TILE_WALL,
+                    TUFF_TILES, TUFF_TILE_STAIRS, TUFF_TILE_WALL,
+
+                    MALACHITE, MALACHITE_STAIRS, MALACHITE_WALL,
+                    POLISHED_MALACHITE, POLISHED_MALACHITE_STAIRS, POLISHED_MALACHITE_WALL,
+
+                    ANDESITE_SPELEOTHEM
             }) {
                 this.dropSelf(object.get());
             }
+
+            for (DeferredBlock<Block> object : new DeferredBlock[]{
+                    COBBLED_ANDESITE_SLAB, COBBLED_DIORITE_SLAB, COBBLED_GRANITE_SLAB, COBBLED_MALACHITE_SLAB, COBBLED_TUFF_SLAB,
+                    ANDESITE_BRICK_SLAB, DIORITE_BRICK_SLAB, GRANITE_BRICK_SLAB, MALACHITE_BRICK_SLAB,
+                    ANDESITE_TILE_SLAB, DIORITE_TILE_SLAB, GRANITE_TILE_SLAB, MALACHITE_TILE_SLAB, TUFF_TILE_SLAB,
+
+                    MALACHITE_SLAB, POLISHED_MALACHITE_SLAB
+            }) {
+                this.add(object.get(), this::createSlabItemTable);
+            }
+
+            this.add(PEBBLES.get(), this::createPebbleDrops);
+            this.add(ANDESITE_PEBBLES.get(), this::createPebbleDrops);
+            this.add(DIORITE_PEBBLES.get(), this::createPebbleDrops);
+            this.add(GRANITE_PEBBLES.get(), this::createPebbleDrops);
+            this.add(MALACHITE_PEBBLES.get(), this::createPebbleDrops);
+            this.add(TUFF_PEBBLES.get(), this::createPebbleDrops);
+
+            this.add(POTTED_MARIGOLD.get(), this.createPotFlowerItemTable(MARIGOLD));
+            this.add(POTTED_ROSE.get(), this.createPotFlowerItemTable(ROSE));
         }
 
         @Override
@@ -112,6 +154,15 @@ public class TLLootTableProvider extends LootTableProvider {
         public LootTable.Builder createLitterDrops(Block litterBlock) {
             return LootTable.lootTable().withPool(
                     LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F)).when(HAS_SHEARS)
+                            .add(this.applyExplosionDecay(litterBlock, LootItem.lootTableItem(litterBlock).apply(
+                                    IntStream.rangeClosed(1, 4).boxed().toList(),
+                                    (count) -> SetItemCountFunction.setCount(ConstantValue.exactly(count)).when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(litterBlock).setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(LitterBlock.AMOUNT, count))))))
+            );
+        }
+
+        public LootTable.Builder createPebbleDrops(Block litterBlock) {
+            return LootTable.lootTable().withPool(
+                    LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                             .add(this.applyExplosionDecay(litterBlock, LootItem.lootTableItem(litterBlock).apply(
                                     IntStream.rangeClosed(1, 4).boxed().toList(),
                                     (count) -> SetItemCountFunction.setCount(ConstantValue.exactly(count)).when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(litterBlock).setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(LitterBlock.AMOUNT, count))))))

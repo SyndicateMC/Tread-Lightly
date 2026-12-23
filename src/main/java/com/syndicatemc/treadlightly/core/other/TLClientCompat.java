@@ -35,8 +35,12 @@ public class TLClientCompat {
                 CUT_SPORE_SPROUTS, SHORT_SPORE_SPROUTS, TALL_SPORE_SPROUTS,
 
                 MARIGOLD, ROSE, ECHINACEA,
+                POTTED_MARIGOLD, POTTED_ROSE,
 
-                MOREL, CHANTERELLE
+                MOREL, CHANTERELLE,
+
+                PEBBLES, ANDESITE_PEBBLES, DIORITE_PEBBLES, GRANITE_PEBBLES, MALACHITE_PEBBLES, TUFF_PEBBLES,
+                ANDESITE_SPELEOTHEM
         }) {
             ItemBlockRenderTypes.setRenderLayer(block.get(), RenderType.cutout());
         }

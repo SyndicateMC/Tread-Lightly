@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#treadlightly:has_feature/bush",
-  "features": "treadlightly:bush",
-  "step": "vegetal_decoration"
-}

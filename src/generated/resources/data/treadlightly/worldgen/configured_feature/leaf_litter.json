@@ -1,4 +1,27 @@
 {
-  "type": "treadlightly:leaf_litter",
-  "config": {}
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "treadlightly:litter",
+          "config": {
+            "block": "treadlightly:leaf_litter",
+            "spread": 2
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "treadlightly:litter",
+          "config": {
+            "block": "treadlightly:dry_leaf_litter",
+            "spread": 2
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
 }

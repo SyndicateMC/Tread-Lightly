@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "treadlightly:block/diorite_brick_slab"
+    },
+    "type=double": {
+      "model": "treadlightly:block/diorite_bricks"
+    },
+    "type=top": {
+      "model": "treadlightly:block/diorite_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "treadlightly:block/andesite_bricks",
+    "side": "treadlightly:block/andesite_bricks",
+    "top": "treadlightly:block/andesite_bricks"
+  }
+}

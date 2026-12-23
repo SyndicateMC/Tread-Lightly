@@ -1,0 +1,19 @@
+{
+  "values": [
+    "treadlightly:cobbled_andesite_wall",
+    "treadlightly:cobbled_diorite_wall",
+    "treadlightly:cobbled_granite_wall",
+    "treadlightly:cobbled_malachite_wall",
+    "treadlightly:andesite_brick_wall",
+    "treadlightly:diorite_brick_wall",
+    "treadlightly:granite_brick_wall",
+    "treadlightly:malachite_brick_wall",
+    "treadlightly:andesite_tile_wall",
+    "treadlightly:diorite_tile_wall",
+    "treadlightly:granite_tile_wall",
+    "treadlightly:malachite_tile_wall",
+    "treadlightly:tuff_tile_wall",
+    "treadlightly:malachite_wall",
+    "treadlightly:polished_malachite_wall"
+  ]
+}

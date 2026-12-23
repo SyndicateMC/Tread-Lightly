@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "treadlightly:cobbled_andesite"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "treadlightly:andesite_pebbles"
+  }
+}

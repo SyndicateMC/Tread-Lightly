@@ -1,10 +1,19 @@
-// 1.21.1	2026-10-31T16:20:02.297817195	Tags for minecraft:worldgen/biome mod id treadlightly
+// 1.21.1	2026-12-12T18:22:25.575627348	Tags for minecraft:worldgen/biome mod id treadlightly
 db75635a9bc36e736cf56101b9c81b3e37b69aac data/treadlightly/tags/worldgen/biome/has_feature/bamboo_shoots.json
-9d1c9cf5e3034e706083564fd5ab6f920c1dcf68 data/treadlightly/tags/worldgen/biome/has_feature/bush.json
-803131c7d95b192e2612f8961156156e39ed00ca data/treadlightly/tags/worldgen/biome/has_feature/leaf_litter.json
-382a7d0cbd429171deff792562ed88e746393eb2 data/treadlightly/tags/worldgen/biome/has_feature/patch_cut_grass.json
-1c5ea78745d042ad93e09fcc0a1ea7a544704a26 data/treadlightly/tags/worldgen/biome/has_feature/patch_dry_grass.json
-9c7fdb45358048f6da3baa6a87d1cff541725ee3 data/treadlightly/tags/worldgen/biome/has_feature/patch_short_grass.json
+5f176659fa27569cc678ddae4a306c2055a89a16 data/treadlightly/tags/worldgen/biome/has_feature/flower_rose.json
+d33354c48d140cc9e5fb0b0999d080851dec011e data/treadlightly/tags/worldgen/biome/has_feature/leaf_litter/coniferous.json
+b43bb92b6dd5e3a14e9569c5f383711f0fab2c86 data/treadlightly/tags/worldgen/biome/has_feature/leaf_litter/deciduous.json
+63cc15f2723d9d0af2299cd998bb15d080d8c528 data/treadlightly/tags/worldgen/biome/has_feature/leaf_litter/mixed.json
+b020f6cdcd2d955793278b2f89a178a1d31e599a data/treadlightly/tags/worldgen/biome/has_feature/ore_malachite.json
+044f9d857b0069ed14ac50e3c0dac1b6f74019e6 data/treadlightly/tags/worldgen/biome/has_feature/outcrops/moderate.json
+bfc3fe14f389079743664f6ffa20565358806436 data/treadlightly/tags/worldgen/biome/has_feature/outcrops/sparse.json
+7a6207cbf7b61e7823ff557ca7e8e46deca64eab data/treadlightly/tags/worldgen/biome/has_feature/patch_bush/dense.json
+64e6881a218f5942f0f9bb3b51f76fe4b4fdff93 data/treadlightly/tags/worldgen/biome/has_feature/patch_bush/moderate.json
+5a09cf2aa6c6672efce9d3d01d5a19686b168583 data/treadlightly/tags/worldgen/biome/has_feature/patch_bush/sparse.json
+f3ef2895c49e29111297e950661e5bc71a79989e data/treadlightly/tags/worldgen/biome/has_feature/patch_dry_grass/moderate.json
+137aad96d0b6078451fc56010bd169ae3f833cd6 data/treadlightly/tags/worldgen/biome/has_feature/patch_dry_grass/sparse.json
+7a6207cbf7b61e7823ff557ca7e8e46deca64eab data/treadlightly/tags/worldgen/biome/has_feature/patch_grass_variants/dense.json
+5a09cf2aa6c6672efce9d3d01d5a19686b168583 data/treadlightly/tags/worldgen/biome/has_feature/patch_grass_variants/moderate.json
+64e6881a218f5942f0f9bb3b51f76fe4b4fdff93 data/treadlightly/tags/worldgen/biome/has_feature/patch_grass_variants/sparse.json
 e230510c9f5c1188c61cd1ad728a3d9a6bd3125f data/treadlightly/tags/worldgen/biome/has_feature/patch_spore_sprouts.json
-f9a896545c22d4bb842118725e279fd175075e52 data/treadlightly/tags/worldgen/biome/has_feature/pine_pile.json
-76e4e377f68e660b03724332f0826958565c805c data/treadlightly/tags/worldgen/biome/has_feature/wheatgrass.json
+c7db4e690edd9083aa1d5ff63fc7d1d37ac5a031 data/treadlightly/tags/worldgen/biome/has_feature/patch_wheatgrass/sparse.json

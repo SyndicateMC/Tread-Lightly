@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "treadlightly:block/andesite_tiles",
+    "side": "treadlightly:block/andesite_tiles",
+    "top": "treadlightly:block/andesite_tiles"
+  }
+}

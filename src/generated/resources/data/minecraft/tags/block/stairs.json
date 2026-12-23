@@ -1,0 +1,19 @@
+{
+  "values": [
+    "treadlightly:cobbled_andesite_stairs",
+    "treadlightly:cobbled_diorite_stairs",
+    "treadlightly:cobbled_granite_stairs",
+    "treadlightly:cobbled_malachite_stairs",
+    "treadlightly:andesite_brick_stairs",
+    "treadlightly:diorite_brick_stairs",
+    "treadlightly:granite_brick_stairs",
+    "treadlightly:malachite_brick_stairs",
+    "treadlightly:andesite_tile_stairs",
+    "treadlightly:diorite_tile_stairs",
+    "treadlightly:granite_tile_stairs",
+    "treadlightly:malachite_tile_stairs",
+    "treadlightly:tuff_tile_stairs",
+    "treadlightly:malachite_stairs",
+    "treadlightly:polished_malachite_stairs"
+  ]
+}

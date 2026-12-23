@@ -1,4 +1,9 @@
-// 1.21.1	2026-11-11T14:16:40.044428483	Tags for minecraft:item mod id treadlightly
-d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/item/bee_food.json
+// 1.21.1	2026-12-19T13:35:56.944274147	Tags for minecraft:item mod id treadlightly
+90ffe3100e5fc22ae38fb1ec0a1122d521440618 data/c/tags/item/cobblestones.json
+e647dc73da7a5e89fab5e9aaa674d507e26892d9 data/c/tags/item/stones.json
+93bc1edfed5ae5ad0f4d78fc1bd0d5afb53dd27a data/minecraft/tags/item/bee_food.json
 d8ffcd1d3abc5d86bf8b765f9f040e7c67d63554 data/minecraft/tags/item/small_flowers.json
-d1da916174e73dbb0a5239f3d502629b68db08f2 data/treadlightly/tags/item/is_unobtainable.json
+61db182d30b69ef4cb1c2c8bfa5c734c098b483e data/minecraft/tags/item/stone_crafting_materials.json
+61db182d30b69ef4cb1c2c8bfa5c734c098b483e data/minecraft/tags/item/stone_tool_materials.json
+623a2b7cbc99f51d9222ac5d7c514718e49ce291 data/minecraft/tags/item/tall_flowers.json
+86643242d56fe321834661cae9d80d6c8939feea data/treadlightly/tags/item/is_unobtainable.json

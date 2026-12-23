@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "treadlightly:config",
+      "value": "cobbled_stones"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "treadlightly:cobbled_malachite"
+  },
+  "result": {
+    "count": 1,
+    "id": "treadlightly:cobbled_malachite_wall"
+  }
+}

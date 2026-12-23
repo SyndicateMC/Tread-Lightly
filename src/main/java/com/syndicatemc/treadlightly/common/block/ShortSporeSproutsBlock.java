@@ -17,7 +17,7 @@ import net.neoforged.neoforge.common.IShearable;
 
 public class ShortSporeSproutsBlock extends BushBlock implements BonemealableBlock, IShearable {
     public static final MapCodec<ShortSporeSproutsBlock> CODEC = simpleCodec(ShortSporeSproutsBlock::new);
-    protected static final VoxelShape SHAPE = Block.box(2.0F, 0.0F, 2.0F, 14.0F, 13.0F, 14.0F);
+    protected static final VoxelShape SHAPE = Block.box(2.0F, 0.0F, 2.0F, 14.0F, 9.0F, 14.0F);
 
     public MapCodec<ShortSporeSproutsBlock> codec() {
         return CODEC;
@@ -41,8 +41,6 @@ public class ShortSporeSproutsBlock extends BushBlock implements BonemealableBlo
 
     public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
         BlockState tallSprouts = TLBlocks.TALL_SPORE_SPROUTS.get().defaultBlockState();
-        if (tallSprouts.canSurvive(level, pos) && level.isEmptyBlock(pos.above())) {
-            DoublePlantBlock.placeAt(level, tallSprouts, pos, 2);
-        }
+        if (tallSprouts.canSurvive(level, pos)) level.setBlock(pos, tallSprouts, 2);
     }
 }

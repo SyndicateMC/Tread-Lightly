@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "treadlightly:config",
+        "value": "cobbled_stones"
+      }
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_granite_pebbles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "treadlightly:granite_pebbles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "treadlightly:granite_from_granite_pebbles"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_granite_pebbles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "treadlightly:granite_from_granite_pebbles"
+    ]
+  }
+}

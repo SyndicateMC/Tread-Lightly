@@ -18,6 +18,8 @@ public class TLClientEvents {
         ItemStack stack = event.getItemStack();
         Player player = event.getEntity();
 
+        if (player == null) return;
+
         if (player.isCreative() || player.isSpectator()) {
             if (stack.is(TLItemTags.IS_UNOBTAINABLE)) event.getToolTip().add(1, Component.translatable("tooltip.treadlightly.unobtainable").withStyle(ChatFormatting.GRAY));
         }

@@ -15,6 +15,9 @@
     "treadlightly:dry_leaf_litter": {
       "chance": 0.1
     },
+    "treadlightly:echinacea": {
+      "chance": 0.65
+    },
     "treadlightly:grass_seeds": {
       "chance": 0.3
     },
@@ -24,11 +27,17 @@
     "treadlightly:leaf_litter": {
       "chance": 0.1
     },
+    "treadlightly:marigold": {
+      "chance": 0.65
+    },
     "treadlightly:mycelium_spores": {
       "chance": 0.3
     },
     "treadlightly:pine_pile": {
       "chance": 0.1
+    },
+    "treadlightly:rose": {
+      "chance": 0.65
     },
     "treadlightly:short_dry_grass": {
       "chance": 0.3

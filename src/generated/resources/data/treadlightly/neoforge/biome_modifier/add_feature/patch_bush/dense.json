@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/patch_bush/dense",
+  "features": "treadlightly:patch_bush/dense",
+  "step": "vegetal_decoration"
+}

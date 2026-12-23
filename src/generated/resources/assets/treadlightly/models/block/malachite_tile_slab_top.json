@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "treadlightly:block/malachite_tiles",
+    "side": "treadlightly:block/malachite_tiles",
+    "top": "treadlightly:block/malachite_tiles"
+  }
+}

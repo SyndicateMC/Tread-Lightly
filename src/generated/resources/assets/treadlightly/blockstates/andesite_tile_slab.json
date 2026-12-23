@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "treadlightly:block/andesite_tile_slab"
+    },
+    "type=double": {
+      "model": "treadlightly:block/andesite_tiles"
+    },
+    "type=top": {
+      "model": "treadlightly:block/andesite_tile_slab_top"
+    }
+  }
+}

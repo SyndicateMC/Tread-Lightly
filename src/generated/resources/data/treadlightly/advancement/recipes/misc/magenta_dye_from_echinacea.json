@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_echinacea": {
+      "conditions": {
+        "items": [
+          {
+            "items": "treadlightly:echinacea"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "treadlightly:magenta_dye_from_echinacea"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_echinacea"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "treadlightly:magenta_dye_from_echinacea"
+    ]
+  }
+}

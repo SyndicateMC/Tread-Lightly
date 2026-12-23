@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/flower_rose",
+  "features": "treadlightly:flower_rose",
+  "step": "vegetal_decoration"
+}

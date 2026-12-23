@@ -1,0 +1,6 @@
+{
+	"parent": "treadlightly:block/template_litter_3",
+	"textures": {
+		"litter": "treadlightly:block/malachite_pebbles"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#treadlightly:has_feature/patch_grass_variants/sparse",
+  "features": "treadlightly:patch_grass_variants/sparse",
+  "step": "vegetal_decoration"
+}
